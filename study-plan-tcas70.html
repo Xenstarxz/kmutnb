@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ตารางอ่านหนังสือ TCAS70 สายวิศวะ มจพ.</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--tx:#18212f;--mu:#5b6575;--line:#dde1e8;--ac:#b4232a}
+@media(prefers-color-scheme:dark){:root{--bg:#12151b;--card:#1b2029;--tx:#e8ebf0;--mu:#9aa4b4;--line:#303846;--ac:#ff7a7f}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.65 "Sarabun",system-ui,sans-serif}
+main{max-width:900px;margin:auto;padding:16px}h1{font-size:1.6rem;margin:.3em 0}h2{border-left:5px solid var(--ac);padding-left:10px;margin-top:2em;font-size:1.25rem}
+.card,details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:10px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}.grid .card{margin:0}
+.big{font-size:2rem;font-weight:700;color:var(--ac)}.mu{color:var(--mu);font-size:.9rem}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;background:var(--card)}th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+summary{cursor:pointer;font-weight:700}label{display:flex;gap:8px;margin:6px 0}input{margin-top:6px}a{color:var(--ac)}
+@media print{body{background:#fff}}
+</style>
+</head>
+<body><main>
+<h1>ตารางอ่าน + เรียน TCAS70 สายวิศวะ (มจพ.)</h1>
+<p class="mu">เริ่ม 9 ธ.ค. 2569 · คณิต ฟิสิกส์ เคมี ความถนัดวิศวะ (TPAT3) + TGAT · ติ๊กช่องเมื่อทำเสร็จ</p>
+<div class="grid" id="count"></div>
+
+<h2>เช็กก่อนเริ่ม</h2>
+<div class="card">
+<label><input type="checkbox" id="c1"><span>สมัคร TGAT/TPAT3 ไว้แล้ว (รับสมัคร 4–10 พ.ย. 2569 ปิดแล้ว) และพิมพ์บัตรที่นั่งสอบได้ตั้งแต่ 7 ธ.ค.</span></label>
+<label><input type="checkbox" id="c2"><span><b>14–20 ม.ค. 2570</b> สมัคร A-Level ที่ student.mytcas.com</span></label>
+<label><input type="checkbox" id="c3"><span><b>ภายใน 28 ก.พ. 2570</b> สมัครรับตรง มจพ. (สอบข้อเขียน) ที่ <a href="https://www.admission.kmutnb.ac.th">admission.kmutnb.ac.th</a></span></label>
+<label><input type="checkbox" id="c4"><span>ถ้าจะใช้คะแนนยื่น มจพ. ด้วย: รอบ TGAT/TPAT 11 ม.ค.–31 มี.ค. · รอบ A-Level 1 มี.ค.–8 เม.ย. 2570</span></label>
+</div>
+
+<h2>มจพ. สอบอะไร</h2>
+<div class="card">
+<p>อ้างอิงระเบียบการ<b>ปี 2569</b> (ปีที่แล้ว) สำหรับวุฒิ ม.6 คณะวิศวกรรมศาสตร์:</p>
+<ul><li>ทุกสาขาวิศวะสอบวิชารหัส <b>201</b></li>
+<li>สายเครื่องกล เคมี การผลิต วัสดุ ฯลฯ สอบ 201 + <b>241</b></li>
+<li>สายไฟฟ้า คอมพิวเตอร์ หุ่นยนต์ สอบ 201 + <b>242</b></li>
+<li>โยธา สอบ 201 + <b>243</b> · อุตสาหการ สอบ 201</li></ul>
+<p>เปิด <a href="https://www.admission.kmutnb.ac.th/sites/default/files/2025-12/rabeubkanRaptonSob2569nn.pdf">ระเบียบการ 2569</a> หน้า 51 ดูชื่อวิชาและคะแนนของแต่ละรหัส แล้วเช็กฉบับปี 2570 อีกครั้ง</p>
+<p class="mu">ปี 2569 สอบข้อเขียน 21 มี.ค. ส่วนวันสอบปี 2570 ให้ยึดตามประกาศของ มจพ.</p>
+</div>
+
+<h2>ตารางประจำวัน</h2>
+<p class="mu">สมมติว่าจันทร์–ศุกร์มีเรียน ปรับเวลาได้ แต่ให้นอนอย่างน้อย 7–8 ชั่วโมง</p>
+<div class="scroll"><table>
+<tr><th>วัน</th><th>18:00–19:30</th><th>19:45–21:00</th><th>21:00–21:30</th></tr>
+<tr><td>จันทร์</td><td>คณิต</td><td>ฟิสิกส์</td><td rowspan="5">จดสูตร + ทำข้อที่ผิดซ้ำ<br>แล้วพัก</td></tr>
+<tr><td>อังคาร</td><td>ฟิสิกส์</td><td>เคมี</td></tr>
+<tr><td>พุธ</td><td>คณิต</td><td>TPAT3</td></tr>
+<tr><td>พฤหัส</td><td>เคมี</td><td>คณิต</td></tr>
+<tr><td>ศุกร์</td><td>ฟิสิกส์</td><td>TGAT</td></tr>
+</table></div>
+<div class="scroll"><table>
+<tr><th>เวลา</th><th>เสาร์</th><th>อาทิตย์</th></tr>
+<tr><td>09:00–11:00</td><td>คณิต (โจทย์)</td><td>จับเวลาทำข้อสอบเก่า</td></tr>
+<tr><td>11:15–12:15</td><td>เคมี</td><td>ตรวจ + วิเคราะห์ข้อผิด</td></tr>
+<tr><td>13:30–15:30</td><td>ฟิสิกส์ (โจทย์)</td><td>ซ่อมบทที่อ่อน</td></tr>
+<tr><td>15:45–17:00</td><td>TPAT3</td><td>พัก</td></tr>
+</table></div>
+<p>วิธีเรียนแต่ละคาบ: ดูคลิป 40 นาที → ปิดคลิปแล้วเขียนสรุปจากความจำ → ทำโจทย์ 10–20 ข้อ → จดข้อผิดลงสมุด</p>
+
+<h2>แผนรายสัปดาห์</h2>
+<p class="mu">เวลาจำกัด: ถ้าบทไหนทำโจทย์พื้นฐานได้เกิน 70% แล้ว ให้ข้ามคลิปไปทำข้อสอบเลย</p>
+<div id="weeks"></div>
+
+<h2>บทเรียนออนไลน์</h2>
+<p class="mu">คัดจากผลค้นหา ยังไม่ได้เปิดดูครบทุกคลิป บางช่องอาจมีทั้งตัวอย่างฟรีและคอร์สเสียเงิน ลองดู 1 ตอนก่อนเลือก</p>
+<div class="card"><b>คณิต</b><ul>
+<li><a href="https://www.youtube.com/playlist?list=PLXOECTf53gMMLo_TS1i-jC_2faTtAJjYa">ปรับพื้นฐานคณิต ม.ปลาย 4 ชั่วโมง</a> (เริ่มที่นี่)</li>
+<li><a href="https://www.youtube.com/watch?v=Pi74VX1P1lA">พี่เหลิม สรุปคณิตพื้นฐานทุกบท</a> (เน้นคณิตพื้นฐาน/คณิต 2 ไม่พอสำหรับ A-Level คณิต 1)</li>
+<li>ค้นใน YouTube: SmartMathPro + ชื่อบท (สำหรับคณิตเพิ่มเติม)</li></ul></div>
+<div class="card"><b>ฟิสิกส์</b><ul>
+<li><a href="https://www.youtube.com/playlist?list=PLmxYBEigCE-9YM4FcMfeh1RJVBpmkaX1_">พี่ฟาร์ม ติว A-Level ฟิสิกส์ ตั้งแต่ปูพื้น</a></li>
+<li><a href="https://www.youtube.com/playlist?list=PLYmbVgk6hLjXy2rRd-4zRp01A4StBc3ha">ฟิสิกส์ ม.4–6 ตัวอย่างครบ 20 บท</a></li>
+<li><a href="https://www.youtube.com/playlist?list=PLAg8eZG-P-qjLzIiYI8BbnmwyiMhcG-sm">อ.พงษ์ศักดิ์ ติวฟรี + PDF โจทย์</a></li></ul></div>
+<div class="card"><b>เคมี</b><ul>
+<li><a href="http://www.tutorpoint.net/free-learn/chem/">ปรับพื้นฐานเคมี (ฟรี)</a></li>
+<li><a href="https://kineticv.ai/curriculum/">เคมี ม.4–6 ครบบท พร้อมภาพเคลื่อนไหว</a></li>
+<li><a href="https://www.youtube.com/playlist?list=PLeeP8Z5POz0IsVCBnUB03cTANY9vy5Ild">พี่กัปตัน ทวนเคมี A-Level</a></li></ul></div>
+<div class="card"><b>ความถนัดวิศวะ TPAT3</b><ul>
+<li><a href="https://www.youtube.com/playlist?list=PLoOyp5APa0USZ4f2axR19VpSEHC8_RvtH">ติวฟรี TPAT3 ครบทุกพาร์ท</a></li>
+<li><a href="https://www.youtube.com/watch?v=UNYwGa36ysI">ตะลุยโจทย์เขียนแบบ + มิติสัมพันธ์</a> (คลิปเก่า ใช้ฝึกพื้นฐาน)</li>
+<li><a href="https://www.trueplookpanya.com/knowledge/content/95311-edu-">ทรูปลูกปัญญา ติว TPAT3</a></li>
+<li><a href="https://static.trueplookpanya.com/trueplookpanya/media/hash_knowledge/202412/35921/48523/FILE_3592148523.pdf">เอกสาร PDF แนวข้อสอบ TPAT3</a></li></ul>
+<p class="mu">เอกสารปีก่อนระบุ 70 ข้อ 180 นาที (เฉลี่ยข้อละประมาณ 2.5 นาที)</p></div>
+<div class="card"><b>TGAT</b>: ฝึก 3 พาร์ท คือ สื่อสารภาษาอังกฤษ (ศัพท์ บทสนทนา อ่าน), คิดอย่างมีเหตุผล (ภาษา ตัวเลข มิติ เหตุผล), สมรรถนะการทำงาน</div>
+</main>
+<script>
+function get(k){try{return localStorage.getItem(k)}catch(e){return null}}
+function set(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+var today=new Date();today.setHours(0,0,0,0);
+[["TPAT3 / TGAT (30 ม.ค. 70)",new Date(2027,0,30)],["A-Level (13–15 มี.ค. 70)",new Date(2027,2,13)],["ปิดรับสมัคร มจพ. ข้อเขียน",new Date(2027,1,28)]].forEach(function(e){
+var d=Math.round((e[1]-today)/864e5);
+document.getElementById("count").innerHTML+='<div class="card"><div class="big">'+(d>0?d+" วัน":d===0?"วันนี้":"ผ่านแล้ว")+'</div>'+e[0]+'</div>'});
+
+// [ช่วง, เป้าหมาย, คณิต, ฟิสิกส์, เคมี, TPAT3/TGAT]
+var W=[
+["1) 9–13 ธ.ค.","วัดระดับ + ปูพื้น","พีชคณิต เศษส่วน เลขยกกำลัง แก้สมการ","หน่วย การแปลงหน่วย เวกเตอร์","อะตอม ตารางธาตุ","ลองทำ TPAT3 1 ชุดเพื่อหาจุดอ่อน"],
+["2) 14–20 ธ.ค.","พื้นฐาน","เซต ตรรกศาสตร์ จำนวนจริง พหุนาม","การเคลื่อนที่แนวตรง กฎนิวตัน","พันธะเคมี","อนุกรมตัวเลข / TGAT อังกฤษ"],
+["3) 21–27 ธ.ค.","พื้นฐาน","ฟังก์ชัน เอกซ์โพเนนเชียล ลอการิทึม","สมดุลกล งาน พลังงาน โมเมนตัม","โมล สูตรเคมี สารละลาย","มิติสัมพันธ์ ภาพคลี่ ภาพ 3 ด้าน / TGAT เหตุผล"],
+["4) 28 ธ.ค.–3 ม.ค.","พื้นฐาน","ตรีโกณมิติ เรขาคณิตวิเคราะห์ ภาคตัดกรวย","โปรเจกไทล์ วงกลม การหมุน SHM","ปริมาณสารสัมพันธ์ แก๊ส","เฟือง รอก คาน / TGAT สมรรถนะ"],
+["5) 4–10 ม.ค.","เน้น TPAT3","เวกเตอร์ เมทริกซ์","ของไหล ความร้อน แก๊ส","อัตราการเกิดปฏิกิริยา","กลศาสตร์เชิงช่าง วงจรไฟฟ้า + จับเวลา 1 ชุด"],
+["6) 11–17 ม.ค.","เน้น TPAT3 + สมัคร A-Level","จำนวนเชิงซ้อน ลำดับอนุกรม","คลื่น เสียง แสง","สมดุลเคมี","ความคิดเชิงวิทย์-วิศวะ ข่าวเทคโนโลยี + 2 ชุด"],
+["7) 18–24 ม.ค.","ตะลุยข้อสอบ","การนับ ความน่าจะเป็น","ไฟฟ้าสถิต ไฟฟ้ากระแส","กรด–เบส","TPAT3 2 ชุด + TGAT 2 ชุด จับเวลา"],
+["8) 25 ม.ค.–1 ก.พ.","สอบ TGAT/TPAT3","ทวนสูตรวันละ 30 นาที","ทวนกลศาสตร์ + ไฟฟ้า","ทวนโมล","ทวนข้อผิด นอนให้พอ · สอบ 30 ม.ค.–1 ก.พ."],
+["9) 2–7 ก.พ.","เข้าโหมด A-Level","สถิติ ตัวแปรสุ่ม การแจกแจง","แม่เหล็กไฟฟ้า","ไฟฟ้าเคมี","พัก TPAT3 / ทำโจทย์เชิงช่างของ มจพ."],
+["10) 8–14 ก.พ.","เก็บบทที่เหลือ","ลิมิต อนุพันธ์","ฟิสิกส์อะตอม นิวเคลียร์","เคมีอินทรีย์","วิชาเฉพาะ มจพ. ตามสาขา (เขียนแบบ/ทฤษฎี)"],
+["11) 15–21 ก.พ.","เก็บบทที่เหลือ","ปริพันธ์","ทวนกลศาสตร์ด้วยข้อสอบ","พอลิเมอร์ + ทักษะและความปลอดภัยในแล็บ","อังกฤษ + วิชาเฉพาะ มจพ."],
+["12) 22–28 ก.พ.","ข้อสอบเก่า + สมัคร มจพ.","A-Level คณิต 1 จับเวลา 2 ชุด","A-Level ฟิสิกส์ 2 ชุด","A-Level เคมี 2 ชุด","ดูคะแนน TGAT/TPAT (28 ก.พ.)"],
+["13) 1–7 มี.ค.","ซ่อมจุดอ่อน","ข้อสอบ 2 ชุด + บทที่ผิดบ่อย","ข้อสอบ 2 ชุด","ข้อสอบ 2 ชุด","วิชาเฉพาะ มจพ. 1 ชม."],
+["14) 8–15 มี.ค.","สอบ A-Level","ทวนสูตร (สอบ 14 และ 15 มี.ค.)","ทวนสูตร (สอบ 13 มี.ค.)","ทวนสรุป (สอบ 14 มี.ค.)","นอนให้พอ"],
+["15) 16 มี.ค.–วันสอบ มจพ.","สอบตรง มจพ.","คณิตประยุกต์กับงานช่าง","กลศาสตร์ ไฟฟ้า","โมล กรด-เบส","อังกฤษ + วิชาเฉพาะรหัส 241/242/243"]];
+var names=["คณิต","ฟิสิกส์","เคมี","ถนัดวิศวะ/อื่นๆ"],box=document.getElementById("weeks");
+W.forEach(function(w,i){
+var h="<summary>สัปดาห์ "+w[0]+" · "+w[1]+"</summary>";
+names.forEach(function(n,j){h+='<label><input type="checkbox" id="w'+i+'_'+j+'"><span><b>'+n+':</b> '+w[j+2]+'</span></label>'});
+var d=document.createElement("details");d.innerHTML=h;if(i===0)d.open=true;box.appendChild(d)});
+document.querySelectorAll("input[type=checkbox]").forEach(function(c){
+c.checked=get(c.id)==="1";c.onchange=function(){set(c.id,c.checked?"1":"0")}});
+</script>
+</body></html>
